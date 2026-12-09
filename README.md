@@ -3,9 +3,9 @@
 Dataset:
 Student Performance.
 
-Project Features,
+Project Features:
 
-A dataset with 100 records.
+Create a dataset with 100 records.
 
 Explore dataset properties.
 
