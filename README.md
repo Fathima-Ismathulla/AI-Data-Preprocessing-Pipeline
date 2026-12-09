@@ -1,9 +1,9 @@
 # AI-Data-Preprocessing-Pipeline Mini Project
 
-Dataset,
+Dataset:
 Student Performance.
 
-Project Features: 
+Project Features,
 
 A dataset with 100 records.
 
