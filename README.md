@@ -5,7 +5,7 @@ Student Performance.
 
 Project Features: 
 
-Create a dataset with 100 records.
+A dataset with 100 records.
 
 Explore dataset properties.
 
